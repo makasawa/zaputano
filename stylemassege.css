@@ -74,7 +74,7 @@ h1 {
   box-sizing: border-box;
   box-shadow: none;
 
- font-size: 50px;
+  /* Убираем ограничение высоты и скролл */
   max-height: none !important;
   overflow-y: visible !important;
 }
@@ -84,7 +84,6 @@ h1 {
   /* Убираем max-height и скролл */
   max-height: none !important;
   overflow-y: visible !important;
-   font-size: 50px;
 }
 
 /* Заголовок окна переписки */
@@ -113,7 +112,7 @@ h1 {
 }
 
 .msg-text {
-  font-size: px;
+  font-size: 14px;
   color: #333;
   white-space: pre-wrap;
 }
@@ -214,7 +213,6 @@ h1 {
     box-shadow: none;
     max-height: none;      /* чтобы окно могло занимать нужную высоту */
     overflow-y: auto;
-    font-size: 50px;
   }
 
   .sms-window.open {
@@ -241,7 +239,7 @@ h1 {
   }
 
   .msg-text {
-    font-size: 15px;
+    font-size: 16px;
     color: #333;
   }
 }
